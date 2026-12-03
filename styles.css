@@ -99,7 +99,7 @@ h1, h2, h3 { margin: 0; line-height: .98; letter-spacing: -.04em; }
 .questions li { font-size: clamp(1.1rem, 2vw, 1.55rem); line-height: 1.35; }
 
 .experiment-frame { margin-top: clamp(4rem, 9vw, 9rem); border: 1px solid var(--accent); background: white; scroll-margin-top: 1rem; }
-.experiment-frame iframe { display: block; width: 100%; height: min(82vh, 60rem); min-height: 38rem; border: 0; }
+.experiment-frame iframe { display: block; width: 100%; height: 50rem; border: 0; overflow: hidden; }
 
 .shared-copy { grid-column: 2; }
 .invitation { background: var(--night); color: white; padding: clamp(5rem, 10vw, 10rem) max(var(--pad), calc((100vw - var(--max)) / 2 + var(--pad))); }
@@ -127,7 +127,6 @@ footer p { margin: 0; }
   .exercise-index small { grid-column: 2; }
   .exercise-body > section:first-child h3, .questions { grid-column: 1; }
   .questions ul { grid-template-columns: 1fr; }
-  .experiment-frame iframe { height: 75vh; min-height: 34rem; }
   footer { grid-template-columns: 1fr; }
 }
 
