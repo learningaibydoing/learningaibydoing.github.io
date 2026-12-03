@@ -47,7 +47,7 @@ h1, h2, h3 { margin: 0; line-height: .98; letter-spacing: -.04em; }
 .hero {
   max-width: var(--max); margin: 0 auto; padding: clamp(5rem, 11vw, 11rem) var(--pad) clamp(4rem, 8vw, 8rem);
 }
-.hero-kicker, .section-label, .exercise-number, .embed-slot span {
+.hero-kicker, .section-label, .exercise-number {
   font-size: .76rem; font-weight: 600; text-transform: uppercase; letter-spacing: .16em;
 }
 .hero-kicker { margin-bottom: 1.5rem; }
@@ -98,13 +98,7 @@ h1, h2, h3 { margin: 0; line-height: .98; letter-spacing: -.04em; }
 .questions ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin: 0; padding: 0; list-style: none; }
 .questions li { font-size: clamp(1.1rem, 2vw, 1.55rem); line-height: 1.35; }
 
-.embed-slot { width: 100%; min-height: 22rem; margin: clamp(4rem, 9vw, 9rem) 0 0; padding: 2rem; border: 1px solid var(--accent); border-radius: 0; appearance: none; color: inherit; font: inherit; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background-color: var(--paper); background-image: linear-gradient(45deg, transparent 49.6%, rgba(214,37,31,.15) 49.7%, rgba(214,37,31,.15) 50.3%, transparent 50.4%); background-size: 42px 42px; transition: background-color .2s, color .2s; }
-.embed-slot:hover, .embed-slot:focus-visible { background-color: #fff; outline: 3px solid var(--accent); outline-offset: 4px; }
-.embed-slot strong { margin-top: .6rem; background: var(--paper); padding: .35rem .7rem; font-size: clamp(1.6rem, 4vw, 3.5rem); letter-spacing: -.04em; }
-.embed-slot span { background: var(--paper); padding: .2rem .45rem; }
-.embed-slot .launch-message { margin-top: 1rem; color: var(--accent); font-size: 1rem; font-weight: 700; letter-spacing: 0; text-transform: none; }
-.embed-slot[aria-expanded="true"] { min-height: 8rem; background-image: none; }
-.experiment-frame { margin-top: 1rem; border: 1px solid var(--accent); background: white; scroll-margin-top: 1rem; }
+.experiment-frame { margin-top: clamp(4rem, 9vw, 9rem); border: 1px solid var(--accent); background: white; scroll-margin-top: 1rem; }
 .experiment-frame iframe { display: block; width: 100%; height: min(82vh, 60rem); min-height: 38rem; border: 0; }
 
 .shared-copy { grid-column: 2; }
