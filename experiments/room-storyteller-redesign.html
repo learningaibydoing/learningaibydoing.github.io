@@ -211,6 +211,25 @@
   }
 
 
+  .ideas { display: flex; flex-wrap: wrap; gap: 8px; margin: 26px 0 0; padding: 0; list-style: none; align-items: center; }
+  .ideas .lab2 { font-size: 15px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; margin-right: 8px; }
+  .idea { border: 1.5px solid var(--ink); background: var(--card); padding: 3px 12px; font-size: 18px; font-weight: 500; }
+  .pins { margin: 18px 0 6px; line-height: 1; }
+  .pin { display: inline-block; background: var(--ink); color: #fff; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 9px; margin: 0 8px 6px 0; }
+  .cm { margin-top: 34px; border-top: 2px solid var(--ink); padding-top: 18px; }
+  .cm h3 { margin: 0 0 6px; font-size: 26px; letter-spacing: -0.01em; }
+  .cm dl { margin: 14px 0 0; }
+  .cmrow { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 8px 24px; padding: 14px 0; border-top: 1px solid var(--line); }
+  .cmrow dt { font-weight: 700; font-size: 20px; }
+  .cmrow dd { margin: 0; font-size: 19px; line-height: 1.4; }
+  .cmrow .see { display: block; margin-top: 6px; color: var(--muted); font-size: 17px; }
+  .cmrow .see b { color: var(--red-dark); font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; margin-right: 8px; }
+  .words { margin: 0 0 30px; }
+  .words ul { list-style: none; margin: 8px 0 0; padding: 0; }
+  .words li { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 4px 24px; padding: 12px 0; border-top: 1px solid var(--line); font-size: 20px; line-height: 1.35; }
+  .words li b { color: var(--red-dark); }
+  @media (max-width: 640px) { .cmrow, .words li { grid-template-columns: 1fr; } }
+
   .texts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 30px; margin: 6px 0 4px; }
   .text { border-top: 4px solid var(--ink); padding-top: 10px; }
   .text h3 { margin: 0; font-size: 22px; font-weight: 700; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
@@ -266,12 +285,13 @@
 <a class="skip" href="#main">Skip to the exercise</a>
 <header class="top"><div class="wrap bar">
   <div class="brand"><span class="mark" aria-hidden="true"></span><span>Learning AI<br>by Doing</span></div>
-  <div class="roomno">Room 02 / 04</div>
+  <div class="roomno">Room 02 / 05</div>
 </div></header>
 <section class="hero"><div class="wrap">
   <p class="eyebrow">Room 02 &middot; Text generation</p>
   <h1>The Room&rsquo;s <em>Storyteller</em></h1>
   <p class="lede">Feed a program two short texts, then watch it write by guessing one word at a time.</p>
+  <ul class="ideas" aria-label="Ideas in this room"><li class="lab2">Ideas in this room</li><li class="idea">Training text</li><li class="idea">Context</li><li class="idea">Probability</li><li class="idea">Randomness</li><li class="idea">Fluency</li></ul>
 </div></section>
 <nav class="steps" aria-label="The five steps"><div class="wrap" id="stepnav"></div></nav>
 <main id="main">
@@ -296,6 +316,7 @@
 <h2 id="h1" tabindex="-1">Teach it, then let it write.</h2>
 
 <p>The storyteller reads these two texts. Everything it will ever write comes from their words.</p>
+<p class="pins" aria-label="Ideas at work here"><span class="pin">Training text</span></p>
 <div class="texts" id="texts"></div>
 <div class="actions">
   <button class="btn" id="teach1">Teach it</button>
@@ -306,6 +327,7 @@
 
 <div class="ask" id="writePanel" hidden>
   <h3>Now let it write</h3>
+<p class="pins" aria-label="Ideas at work here"><span class="pin">Context</span><span class="pin">Randomness</span></p>
   <div class="ctl"><div class="lab">Write like</div>
     <div class="seg" id="segSrc" role="group" aria-label="Which text to write like">
       <button type="button" data-v="A" aria-pressed="true">Text A</button><button type="button" data-v="B" aria-pressed="false">Text B</button>
@@ -330,6 +352,7 @@
     </div></div>
   <div class="storybox" id="story" aria-live="polite"><span class="empty">Choose a start, then pick a word.</span></div>
   <div class="looknote" id="lookNote"></div>
+  <p class="pins" aria-label="Ideas at work here"><span class="pin">Probability</span></p>
   <div class="wcs" id="wcs"></div>
   <div class="morenote" id="moreNote"></div>
   <div class="actions">
@@ -350,6 +373,7 @@
 <h2 id="h2" tabindex="-1">Look inside.</h2>
 
 <div id="observe"></div>
+<section class="cm" aria-labelledby="cmhstoryteller"><h3 id="cmhstoryteller">Concepts made visible</h3><p class="small">Words you can take with you. Each one is something you just saw in this room.</p><dl><div class="cmrow"><dt>Training text</dt><dd>The writing a program learns from. It can only reuse what is in it.<span class="see"><b>See it</b> Text A and Text B in step 2.</span></dd></div><div class="cmrow"><dt>Context</dt><dd>How much of the text so far the program looks at before choosing a word.<span class="see"><b>See it</b> The &ldquo;It looks back at&rdquo; setting: one word or two.</span></dd></div><div class="cmrow"><dt>Probability</dt><dd>How likely each possible next word is, counted from the training text.<span class="see"><b>See it</b> The odds beside each word it could pick.</span></dd></div><div class="cmrow"><dt>Randomness</dt><dd>A setting that lets less likely words through, so the writing varies.<span class="see"><b>See it</b> Careful, Balanced and Adventurous.</span></dd></div><div class="cmrow"><dt>Fluency</dt><dd>Writing that sounds right whether or not it is true.<span class="see"><b>See it</b> Its sentences read smoothly, yet it only counted words.</span></dd></div></dl></section>
 <div class="actions"><button class="btn" data-go="3">Change something &rarr;</button></div>
 
 </div></div></section>
@@ -386,6 +410,7 @@
   <li>What changed when you moved from Careful to Adventurous? Who decides how bold it should be?</li>
   <li>Where do you already see a program guessing the next word, such as on a phone or in an email?</li>
 </ol>
+<div class="words"><p class="eyebrow">Use the words</p><ul><li><b>Training text</b><span>Whose writing did it learn from? What could it never say?</span></li><li><b>Context</b><span>What changes when it remembers two words instead of one?</span></li><li><b>Probability</b><span>When is the likely word different from the true one?</span></li><li><b>Randomness</b><span>Who decides how bold it should be?</span></li><li><b>Fluency</b><span>Where have you seen a smooth answer that was wrong?</span></li></ul></div>
 <div class="take"><p class="eyebrow">Take away</p>
 <p>The storyteller does not know what it is saying. It picks a likely next word from the texts it was given, so a fluent sentence is not the same as a true one.</p></div>
 <div class="actions">
