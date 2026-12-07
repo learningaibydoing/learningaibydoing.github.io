@@ -38,7 +38,8 @@ h1, h2, h3 { margin: 0; line-height: .98; letter-spacing: -.04em; }
   border-bottom: 1px solid var(--line);
 }
 .wordmark { display: inline-flex; align-items: flex-start; gap: .7rem; width: fit-content; font-weight: 600; line-height: 1.05; text-decoration: none; }
-.wordmark-mark { width: .9rem; height: .9rem; border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: translateY(.18rem); }
+.wordmark-logo { width: 1.6rem; height: 1.6rem; flex: 0 0 1.6rem; overflow: hidden; transform: translateY(-.05rem); }
+.wordmark-logo img { display: block; width: 250%; max-width: none; height: auto; transform: translate(-30%, -18%); }
 .desktop-nav { display: flex; gap: clamp(1.5rem, 4vw, 4rem); font-size: .9rem; }
 .desktop-nav a { text-decoration: none; border-bottom: 1px solid transparent; }
 .desktop-nav a:hover, .desktop-nav a:focus-visible { border-color: var(--accent); }

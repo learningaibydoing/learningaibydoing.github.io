@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Four hands-on encounters with the ideas behind machine learning.">
+  <meta name="description" content="A cross-disciplinary, game-based curriculum for understanding and critically engaging with artificial intelligence.">
   <meta name="theme-color" content="#f7f6f2">
   <title>Learning AI by Doing</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,7 +16,9 @@
 
   <header class="site-header">
     <a class="wordmark" href="#top" aria-label="Learning AI by Doing, home">
-      <span class="wordmark-mark" aria-hidden="true"></span>
+      <span class="wordmark-logo" aria-hidden="true">
+        <img src="assets/learning-ai-by-doing-logo.jpg" alt="">
+      </span>
       <span>Learning AI<br>by Doing</span>
     </a>
     <nav class="desktop-nav" aria-label="Primary navigation">
@@ -35,12 +37,12 @@
   
   <main id="main">
     <section class="hero" id="top" aria-labelledby="page-title">
-      <div class="hero-kicker">A participatory guide to machine learning</div>
+      <div class="hero-kicker">A cross-disciplinary, game-based AI curriculum</div>
       <h1 id="page-title">Learning AI<br>by <em>Doing</em></h1>
-      <p class="hero-subtitle">Hands-on encounters with the ideas behind machine learning</p>
+      <p class="hero-subtitle">Opening the black box through explanation, experimentation, and inquiry</p>
       <div class="hero-grid">
-        <p class="hero-intro">Artificial intelligence often arrives as a finished product: a chatbot answers, an image appears, or a feed seems to know what we want. The inner workings of the machinery remain out of sight.</p>
-        <p>This project brings a few of those hidden processes into the room, where we can touch them, change them, question them, and watch the calculations unfold step by step.</p>
+        <p class="hero-intro">Artificial intelligence has become increasingly accessible, but the knowledge underlying it has not. People are expected to use, evaluate, and make decisions about AI without necessarily understanding how it works, what it can do, or where its limitations lie.</p>
+        <p>This project brings some of those hidden processes into the room. Through visual explanations, interactive experiments, and humanistic inquiry, learners can touch, change, question, and observe simplified AI systems as their calculations unfold.</p>
       </div>
       <a class="outline-link" href="#exercises">Explore the exercises</a>
     </section>
@@ -48,16 +50,17 @@
     <section class="intro-section" id="about" aria-labelledby="about-title">
       <div class="section-label">About the project</div>
       <div class="intro-copy">
-        <h2 id="about-title">Curiosity and lived experience are enough.</h2>
-        <p>It is designed for people meeting AI for the first time, including students, humanities scholars, educators, artists, community members, and workers whose fields are being reshaped by automated systems. No coding or mathematical background is required.</p>
-        <p>Work through the exercises alone, with a partner, or as a group. Begin by making a prediction. Interact with the system. Notice what surprises you. Then change one thing and try again. The discussion after each experiment is as important as the result on the screen.</p>
+        <h2 id="about-title">Understanding AI should not belong to one discipline.</h2>
+        <p>The curriculum connects computer science and engineering with the arts, humanities, and design. It is for students, educators, artists, community members, workers, and anyone meeting AI for the first time. Curiosity and lived experience are enough; no coding or mathematical background is required.</p>
+        <p>Each room combines three forms of learning: <strong>computational understanding</strong> makes technical and mathematical ideas visible; <strong>experiential learning</strong> lets participants experiment with simplified systems; and <strong>humanistic inquiry</strong> asks how computation differs from human understanding, whose choices shape a system, and where automation should stop.</p>
+        <p>Work alone, with a partner, or as a group. Begin with a prediction, interact with the system, observe what surprises you, change one thing, and try again. Discussion is not an add-on to the experiment; it is part of how understanding is made.</p>
         <p class="rhythm"><span>Predict</span><span>Try</span><span>Observe</span><span>Change</span><span>Discuss</span></p>
       </div>
     </section>
 
     <section class="overview" id="exercises" aria-labelledby="overview-title">
       <div class="section-label">At a glance</div>
-      <h2 id="overview-title">Four rooms.<br>Four ways to see AI differently.</h2>
+      <h2 id="overview-title">Four rooms.<br>Four ways to open the black box.</h2>
       <ol class="exercise-index">
         <li><a href="#listener"><span>01</span><strong>Room Listener Classifier</strong><small>Learning from labeled examples</small></a></li>
         <li><a href="#storyteller"><span>02</span><strong>Room Storyteller</strong><small>Predicting the next word</small></a></li>
@@ -75,8 +78,8 @@
       <div class="exercise-body">
         <section>
           <h3>What this experience reveals</h3>
-          <p>Many machine-learning systems are not programmed with a complete set of rules. Instead, people give them examples with labels attached. The system looks for recurring patterns and uses those patterns to classify something new.</p>
-          <p>Here, the room teaches a listener to sort sentences into four feelings: Grateful, Missing Someone, Worried, and Hopeful. It does not feel emotions or understand a sentence as a person would. It counts patterns in the words it has been shown and calculates which label seems to fit best.</p>
+          <p>Many machine-learning systems are not given a complete set of rules. They learn patterns from examples that people select and label, then use those patterns to classify something new. This room makes that process visible by teaching a listener to sort sentences into four feelings: Grateful, Missing Someone, Worried, and Hopeful.</p>
+          <p>The listener does not feel emotions or understand a sentence as a person would. It counts patterns in the words it has been shown and calculates which label seems to fit best. By changing the examples, participants can see how human choices about data and categories shape what the system appears to know.</p>
         </section>
         <section class="concepts">
           <h3>Concepts made visible</h3>
@@ -123,8 +126,8 @@
       <div class="exercise-body">
         <section>
           <h3>What this experience reveals</h3>
-          <p>A text generator produces language one small step at a time. Given the words that came before, it estimates which word might come next. It chooses one, adds it to the sequence, and repeats. This can produce remarkably fluent writing. Fluency, however, is not evidence of knowledge or truth.</p>
-          <p>The room gives the storyteller two short bodies of writing. Participants inspect its predictions, choose the next word themselves, or let the program continue. The experience makes probability visible and shows how source material shapes a generated voice.</p>
+          <p>A text generator produces language one small step at a time. Given the words that came before, it estimates which word might come next, chooses one, adds it to the sequence, and repeats. This can produce remarkably fluent writing, but fluency is not evidence of knowledge, understanding, or truth.</p>
+          <p>Participants give the storyteller two short bodies of writing, inspect its predictions, choose the next word themselves, or let the program continue. The experience makes probability visible while inviting questions about where a generated “voice” comes from, why plausible language can be false, and who is responsible for choosing its source material.</p>
         </section>
         <section class="concepts">
           <h3>Concepts made visible</h3>
@@ -173,7 +176,7 @@
         <section>
           <h3>What this experience reveals</h3>
           <p>Many image generators begin with visual noise and repeatedly alter it until an image emerges. At each step, the system moves the noisy picture toward patterns learned from examples. The process can feel like discovery, but its possibilities have already been shaped by training material and by human decisions connecting words and images.</p>
-          <p>Participants make a small collection of drawings and attach words to them. The painter begins with static, then settles the image step by step under the influence of those drawings and descriptions.</p>
+          <p>Participants create a small collection of drawings, attach words to them, and watch the painter turn static into an image under their influence. Changing the collection reveals how generation depends on what is present, what is absent, and whose creative labor has been made available to the system.</p>
         </section>
         <section class="concepts">
           <h3>Concepts made visible</h3>
@@ -221,8 +224,8 @@
       <div class="exercise-body">
         <section>
           <h3>What this experience reveals</h3>
-          <p>Recommendation systems organize much of everyday life: news feeds, music, films, shopping, job listings, and workplace dashboards. They often predict what we may want by comparing our behavior with other people. A recommendation is not simply a reflection of taste. It can influence what we encounter next.</p>
-          <p>Participants respond to activities and posts. The matcher compares those choices with other profiles, identifies nearby tastes, and builds a feed. Changing how many neighbors it follows shows how personalization can create variety, sameness, or a narrow bubble.</p>
+          <p>Recommendation systems organize much of everyday life: news feeds, music, films, shopping, job listings, and workplace dashboards. They often predict what we may want by comparing our behavior with other people. A recommendation does not simply reflect taste; it can also shape what we encounter and choose next.</p>
+          <p>Participants respond to activities and posts while the matcher compares their choices with other profiles and builds a feed. Changing how many neighbors it follows shows how personalization can create variety, sameness, or a narrow bubble—and opens questions about whose goals a feed is designed to serve.</p>
         </section>
         <section class="concepts">
           <h3>Concepts made visible</h3>
@@ -264,17 +267,17 @@
 
     <section class="shared-lesson" id="shared-lesson" aria-labelledby="shared-title">
       <div class="section-label">What these exercises share</div>
-      <h2 id="shared-title">What goes in shapes what comes out.</h2>
+      <h2 id="shared-title">What goes in shapes what comes out—and what becomes possible.</h2>
       <div class="shared-copy">
         <p>Across all four experiences, the machine does not encounter the world directly. It works through traces selected by people: sentences placed under labels, texts chosen as examples, drawings paired with words, and clicks treated as signs of preference.</p>
-        <p>Machine learning transforms examples into patterns. Those patterns can amplify assumptions, erase differences, or create unexpected combinations. Learning to use AI therefore requires more than operating a tool. It requires inspecting the relationship among data, design, power, and consequence.</p>
+        <p>Machine learning transforms those examples into patterns. The patterns can amplify assumptions, erase differences, or create unexpected combinations. Understanding AI therefore requires more than learning to operate a tool: it requires examining the relationships among data, design, human judgment, power, and consequence.</p>
       </div>
     </section>
 
     <section class="invitation" aria-labelledby="invitation-title">
       <div class="section-label">A final invitation</div>
       <h2 id="invitation-title">Bring your skepticism.<br>Bring your imagination.</h2>
-      <p>Treat each prototype as the beginning of a conversation rather than a demonstration with one correct conclusion. Professional knowledge, cultural memory, ethical judgment, skepticism, and imagination are not obstacles to technical understanding. They are among the most important tools we have for deciding what artificial intelligence should—and should not—become.</p>
+      <p>Treat each prototype as the beginning of a conversation rather than a demonstration with one correct conclusion. The goal is not to advocate for or against AI, but to build the knowledge, confidence, and critical judgment needed to decide when, how, and why to engage with it—and when not to. Professional knowledge, cultural memory, ethical judgment, skepticism, and imagination are essential to deciding what artificial intelligence should—and should not—become.</p>
       <a class="outline-link light" href="#top">Return to the beginning</a>
     </section>
   </main>
@@ -282,7 +285,7 @@
   <footer>
     <div class="footer-project">
       <strong>Learning AI by Doing</strong>
-      <p>A hands-on introduction to machine learning.</p>
+      <p>A cross-disciplinary, hands-on curriculum for understanding and critically engaging with AI.</p>
     </div>
     <div class="footer-authors">
       <strong>Authors:</strong>
